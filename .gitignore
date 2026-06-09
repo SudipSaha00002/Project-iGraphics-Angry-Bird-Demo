@@ -1,0 +1,24 @@
+# Code::Blocks files
+*.layout
+*.depend
+
+# Compiled binaries and object files
+bin/
+obj/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# IDE specific files
+.objs/
+.dep/
+ipch/
+*.sdf
+*.suo
+*.user
+*.ncb
+*.tlog
+*.log
